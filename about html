@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>About Target</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>About Target</h1>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="products.html">Products</a>
+  <a href="visit.html">Visit Us</a>
+</nav>
+
+<section>
+  <h2>Our Story</h2>
+  <p>Target is a popular retail store known for offering stylish and affordable products. It was founded in 1962 and has grown into one of the largest retailers in the U.S.</p>
+
+  <h2>History</h2>
+  <p>Target began as a discount division of the Dayton Company and quickly became a household name.</p>
+
+  <h2>Hours of Operation</h2>
+  <table>
+    <tr><th>Day</th><th>Hours</th></tr>
+    <tr><td>Monday - Friday</td><td>8 AM - 10 PM</td></tr>
+    <tr><td>Saturday</td><td>8 AM - 11 PM</td></tr>
+    <tr><td>Sunday</td><td>9 AM - 9 PM</td></tr>
+  </table>
+
+  <h2>Highlights</h2>
+  <ul>
+    <li>Affordable prices</li>
+    <li>Wide variety of products</li>
+    <li>Clean and modern stores</li>
+    <li>Online shopping and pickup</li>
+  </ul>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Products</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>Popular Products</h1>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="products.html">Products</a>
+  <a href="visit.html">Visit Us</a>
+</nav>
+
+<section class="gallery">
+
+  <div class="card">
+    <img src="tv.jpg">
+    <h3>Smart TV</h3>
+    <p>$399.99</p>
+    <p>High-quality 4K television.</p>
+  </div>
+
+  <div class="card">
+    <img src="shoes.jpg">
+    <h3>Running Shoes</h3>
+    <p>$59.99</p>
+    <p>Comfortable and stylish.</p>
+  </div>
+
+  <div class="card">
+    <img src="coffee.jpg">
+    <h3>Coffee Maker</h3>
+    <p>$29.99</p>
+    <p>Brew fresh coffee daily.</p>
+  </div>
+
+  <div class="card">
+    <img src="backpack.jpg">
+    <h3>Backpack</h3>
+    <p>$24.99</p>
+    <p>Perfect for school or travel.</p>
+  </div>
+
+  <div class="card">
+    <img src="lamp.jpg">
+    <h3>Desk Lamp</h3>
+    <p>$19.99</p>
+    <p>Bright and energy efficient.</p>
+  </div>
+
+</section>
+
+</body>
+</html>
